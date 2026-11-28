@@ -61,7 +61,7 @@ The following charts are publication-safe reconstructions from the saved Excel c
 
 ### 1. Annual sales and profit performance
 
-![Annual sales and profit](Charts/01_Annual_Sales.png)
+![Annual sales and profit](01_Annual_Sales.png)
 
 **Finding:** Recorded net sales fell from 11.06M in 2016 to 10.61M in 2017 (approximately 4.03%), even as orders increased from 20,859 to 21,866. Profit margin improved from 11.85% to 12.29%.
 
@@ -69,7 +69,7 @@ The following charts are publication-safe reconstructions from the saved Excel c
 
 ### 2. Monthly net sales trends
 
-![Monthly net sales trend](Charts/02_Monthly_Trend.png)
+![Monthly net sales trend](02_Monthly_Trend.png)
 
 **Finding:** September 2017 was the highest-selling month (1.03M). Recorded sales declined sharply from November 2017 onward.
 
@@ -77,7 +77,7 @@ The following charts are publication-safe reconstructions from the saved Excel c
 
 ### 3. Profit margin by discount group
 
-![Profit margin by discount group](Charts/03_Discount_Margin.png)
+![Profit margin by discount group](03_Discount_Margin.png)
 
 | Discount group | Profit margin |
 |---|---:|
@@ -92,7 +92,7 @@ The following charts are publication-safe reconstructions from the saved Excel c
 
 ### 4. Customer segment performance
 
-![Customer segment contribution](Charts/04_Customer_Segments.png)
+![Customer segment contribution](04_Customer_Segments.png)
 
 **Finding:** Consumers contributed 51.93% of recorded net sales, followed by Corporate (30.35%) and Home Office (17.73%). Corporate had the highest average order value (505.17).
 
@@ -100,7 +100,7 @@ The following charts are publication-safe reconstructions from the saved Excel c
 
 ### 5. International market performance
 
-![International market performance](Charts/05_Market_Performance.png)
+![International market performance](05_Market_Performance.png)
 
 **Finding:** Europe led net sales (9.77M) and total profit (1.17M), followed by LATAM. USCA had the highest market profit margin (12.39%).
 
@@ -108,7 +108,7 @@ The following charts are publication-safe reconstructions from the saved Excel c
 
 ### 6. Shipping mode performance
 
-![Late order rate by shipping mode](Charts/06_Shipping_Performance.png)
+![Late order rate by shipping mode](06_Shipping_Performance.png)
 
 | Shipping mode | Distinct orders | Late orders | Late order rate |
 |---|---:|---:|---:|
